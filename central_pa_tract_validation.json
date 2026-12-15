@@ -1,0 +1,83 @@
+{
+  "tract_count": 373,
+  "count_by_county": {
+    "Adams": 27,
+    "Cumberland": 55,
+    "Dauphin": 67,
+    "Lancaster": 116,
+    "York": 108
+  },
+  "unique_geoid": 373,
+  "join_coverage": {
+    "B01003": 373,
+    "B19013": 373,
+    "B17001": 373,
+    "B18101": 373
+  },
+  "s1810_rows": 0,
+  "missing_counts": {
+    "geoid": 0,
+    "geoid_fq": 0,
+    "state_fips": 0,
+    "county_fips": 0,
+    "county": 0,
+    "tract_code": 0,
+    "tract_name": 0,
+    "acs_start": 0,
+    "acs_end": 0,
+    "tiger_year": 0,
+    "aland_m2": 0,
+    "awater_m2": 0,
+    "land_km2": 0,
+    "label_lat": 0,
+    "label_lon": 0,
+    "population": 0,
+    "population_moe": 0,
+    "population_density": 0,
+    "population_density_moe": 0,
+    "median_household_income": 2,
+    "median_household_income_moe": 2,
+    "poverty_universe": 0,
+    "poverty_universe_moe": 0,
+    "poverty_count": 0,
+    "poverty_count_moe": 0,
+    "poverty_rate": 1,
+    "poverty_pct": 1,
+    "poverty_pct_moe_approx": 1,
+    "disability_universe": 0,
+    "disability_universe_moe": 0,
+    "disability_count": 0,
+    "disability_count_moe": 0,
+    "disability_rate": 1,
+    "disability_pct": 1,
+    "disability_pct_moe": 1,
+    "disability_source": 0,
+    "S1810_status": 0,
+    "S1810_C01_001E": 373,
+    "S1810_C01_001M": 373,
+    "S1810_C02_001E": 373,
+    "S1810_C02_001M": 373,
+    "S1810_C03_001E": 373,
+    "S1810_C03_001M": 373
+  },
+  "population_estimate_sum": 1684886,
+  "sources_sha256": {
+    "tracts.zip": "934e5ee0973b2f57359bf43c810b547aacaaee17069bcbbe5b6b610006dcc71b",
+    "b01003.dat": "38d1a992bb058d184009b10b9b34987279aee575e4323165cfb5706c69b6ca90",
+    "b19013.dat": "b25a176b0e6c339b6f3a2a0d3d8446bf06f5f080b4395993ec9a8313efb1c229",
+    "b17001.dat": "707adda8aaff136382f4fe0858617d09062da48b1a3d2ab2e9a1047def09b531",
+    "b18101.dat": "efd8f4945ac4c4986b9a7b9478b7b831e83cc1430e0ead22b2d1f47eae8d4ec4"
+  },
+  "geometry_validation": {
+    "engine": "GDAL/GEOS",
+    "epsg": 4326,
+    "features": 373,
+    "invalid_or_empty": 0,
+    "polygon_types": [
+      "Polygon",
+      "MultiPolygon"
+    ]
+  },
+  "csv_geojson_attributes_match": true,
+  "s1810_limitation": "Not retrieved; B18101-derived estimates and approximate MOEs; published S1810 fields remain null."
+}

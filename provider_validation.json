@@ -1,0 +1,46 @@
+{
+  "hrsa": {
+    "source_features": 395,
+    "retained": 148,
+    "inside_study": 35,
+    "outside_study": 113,
+    "inside_county": {
+      "York": 5,
+      "Lancaster": 20,
+      "Dauphin": 5,
+      "Adams": 3,
+      "Cumberland": 2
+    },
+    "by_state": {
+      "MD": 41,
+      "PA": 99,
+      "WV": 1,
+      "DE": 7
+    },
+    "routing_candidates": 124,
+    "exclusions": {
+      "outside_50km": 246,
+      "address_suppressed_or_missing": 1
+    }
+  },
+  "hospitals": {
+    "source_features": 226,
+    "retained": 63,
+    "inside_study": 22,
+    "outside_study": 41,
+    "inside_county": {
+      "Lancaster": 5,
+      "Dauphin": 6,
+      "York": 6,
+      "Cumberland": 4,
+      "Adams": 1
+    },
+    "by_state": {
+      "PA": 63
+    },
+    "routing_candidates": null,
+    "exclusions": {
+      "outside_50km": 163
+    }
+  }
+}

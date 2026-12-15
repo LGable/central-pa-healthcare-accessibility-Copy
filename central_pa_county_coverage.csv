@@ -1,0 +1,6 @@
+county,tracts,population,area_km2,hrsa_area_pct,hospital_area_pct,hospital_alt_area_pct,hospital_repair_sensitive_tracts,neither_area_pct,candidate_tracts
+Adams,27,106115,1351.25,98.732,100.0,97.563,5,0.0,0
+Cumberland,55,268323,1425.46,95.127,91.985,82.991,3,2.359,2
+Dauphin,67,289593,1445.46,72.172,47.11,47.11,0,27.692,8
+Lancaster,116,557931,2548.12,96.46,80.846,80.846,0,3.538,5
+York,108,462924,2358.77,90.073,87.275,87.249,1,8.822,6
